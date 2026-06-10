@@ -36,5 +36,5 @@ Suggests:
     svglite,
     jpeg
 Config/testthat/edition: 3
-Config/Needs/website: pkgdown
+Config/Needs/website: CTTIR/themakR, pkgdown
 VignetteBuilder: knitr
