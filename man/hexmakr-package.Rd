@@ -61,5 +61,10 @@ Authors:
   \item R. Heller \email{raban.heller@uni-ulm.de}
 }
 
+Other contributors:
+\itemize{
+  \item The JetBrains Mono Project Authors (JetBrains Mono font) [copyright holder]
+}
+
 }
 \keyword{internal}
