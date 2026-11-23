@@ -142,6 +142,29 @@ test_that("files in a kept directory are refreshed when the hexmakR version chan
   expect_setequal(list.files(dir, all.files = TRUE, no.. = TRUE), c(".hexmakR-version", "phenoscapR"))
 })
 
+test_that("assets tied with a renewed version stamp are refreshed", {
+  # Windows file times advance in steps of milliseconds, so a file written just
+  # before the stamp was renewed could carry the stamp's own time, and it was
+  # kept. A file time ahead of the clock stands for that tie on any system.
+  dir <- withr::local_tempdir()
+  svg <- hex_asset("phenoscapR", dir = dir)
+  master <- read_bytes(svg)
+  stamp <- file.path(dir, ".hexmakR-version")
+  notes <- file.path(dir, "phenoscapR", "notes.txt")
+  writeLines("not an asset", notes)
+  writeBin(charToRaw("stale"), svg)
+  writeLines("hexmakR 0.3.0", stamp)
+  ahead <- Sys.time() + 3600
+  Sys.setFileTime(c(svg, notes), ahead)
+  expect_identical(read_bytes(hex_asset("phenoscapR", dir = dir)), master)
+  # The new copy is reused, and files hexmakR does not write keep their time.
+  copied <- file.mtime(svg)
+  expect_identical(read_bytes(hex_asset("phenoscapR", dir = dir)), master)
+  expect_equal(file.mtime(svg), copied)
+  expect_lt(abs(as.numeric(difftime(file.mtime(notes), ahead, units = "secs"))),
+            1)
+})
+
 test_that("icons are drawn on demand under the master file names", {
   skip_without_cairo()
   dir <- withr::local_tempdir()
@@ -330,5 +353,31 @@ test_that("all generic icons are reusable and editable in project logos", {
   for (group in hexmakr_icons()) for (icon in names(group)) {
     g <- hex_grob(logo_design("Study", shape = "square", icon = icon))
     expect_gt(length(g$children), 2)
+  }
+})
+
+test_that("printing a design keeps its proportions on any device", {
+  drawn <- function(design, width, height) {
+    grDevices::pdf(NULL, width = width, height = height)
+    on.exit(grDevices::dev.off(), add = TRUE)
+    expect_invisible(print(design))
+    grid::seekViewport("hex-design")
+    size <- c(grid::convertWidth(grid::unit(1, "npc"), "inches", valueOnly = TRUE),
+              grid::convertHeight(grid::unit(1, "npc"), "inches", valueOnly = TRUE))
+    c(size, grid::get.gpar("lex")$lex)
+  }
+  hex <- hex_design("phenoscapR")
+  for (device in list(c(7, 7), c(8, 4), c(3, 9))) {
+    size <- drawn(hex, device[1], device[2])
+    expect_equal(size[1] / size[2], sqrt(3) / 2, tolerance = 1e-6)
+    expect_true(size[1] <= device[1] + 1e-6 && size[2] <= device[2] + 1e-6)
+    # Line widths follow the six-inch export master.
+    expect_equal(size[3], size[1] / 6, tolerance = 1e-6)
+  }
+  for (design in list(logo_design("P", shape = "square"),
+                      logo_design("P", shape = "pentagon"),
+                      hex_design("phenoscapR", layout = "motif"))) {
+    size <- drawn(design, 8, 4)
+    expect_equal(size[1:2], c(4, 4), tolerance = 1e-6)
   }
 })
