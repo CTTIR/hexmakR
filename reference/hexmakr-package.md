@@ -77,13 +77,11 @@ Useful links:
 
 ## Author
 
-**Maintainer**: R. Heller <raban.heller@uni-ulm.de>
-() \[copyright holder\]
+**Maintainer**: R. Heller <raban.heller@uni-ulm.de> \[copyright holder\]
 
 Authors:
 
-- R. Heller <raban.heller@uni-ulm.de>
-  \[copyright holder\]
+- R. Heller <raban.heller@uni-ulm.de> \[copyright holder\]
 
 Other contributors:
 

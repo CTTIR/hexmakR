@@ -3,7 +3,6 @@
 ## Authors
 
 - **R. Heller**. Author, maintainer, copyright holder.
-  
 
 - **The JetBrains Mono Project Authors**. Copyright holder.  
   JetBrains Mono font
