@@ -587,7 +587,7 @@
       shiny::h2("Create your own logo"),
       shiny::p("Start with a new hexagon, pentagon or square logo. Add shapes, edit individual parts, and reuse selected gallery artwork when helpful. Save a portable project to continue later, or export PNG, SVG, PDF and an R recipe."),
       shiny::h3("CTTIR Gallery"),
-      shiny::p("The CTTIR Gallery contains 45 original identities with light, dark and monochrome masters. Browsing never replaces your work; adding a part or loading a whole design is an explicit action."),
+      shiny::p("The CTTIR Gallery contains 44 original identities with light, dark and monochrome masters. Browsing never replaces your work; adding a part or loading a whole design is an explicit action."),
       shiny::h3("Classic designer"),
       shiny::tags$pre('hexmakr_app(workspace = "classic")'),
       shiny::h3("R workflow"),

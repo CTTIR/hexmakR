@@ -8,9 +8,9 @@ test_that("offscreen rendering preserves the user's graphics devices", {
 
 master_stem <- function(mode, layout) paste0(layout, if (mode == "light") "" else paste0("-", mode))
 
-test_that("all 45 identities have their 270 unchanged SVG masters", {
+test_that("all 44 identities have their 264 unchanged SVG masters", {
   registry <- hex_catalog()
-  expect_equal(nrow(registry), 45)
+  expect_equal(nrow(registry), 44)
   expect_equal(anyDuplicated(registry$name), 0)
   expect_setequal(hex_catalog("spectral")$family, "spectral")
   files <- character()
@@ -19,8 +19,8 @@ test_that("all 45 identities have their 270 unchanged SVG masters", {
     expect_identical(basename(f), paste0(master_stem(mode, layout), ".svg"))
     files <- c(files, f)
   }
-  expect_length(files, 270)
-  expect_equal(length(unique(tolower(files))), 270)
+  expect_length(files, 264)
+  expect_equal(length(unique(tolower(files))), 264)
   expect_false(identical(readBin(hex_asset("CTTIR"), "raw", 1e6), readBin(hex_asset("cttiR"), "raw", 1e6)))
   expect_true(all(file.exists(files)))
   expect_error(hex_asset("../escape"), "Unknown")
@@ -46,7 +46,7 @@ test_that("SVG and PDF masters are copied byte for byte into the on-demand folde
       expect_identical(read_bytes(f), read_bytes(file.path(archive, file)), info = file)
       served[file] <- f
     }
-  expect_length(list.files(dir, recursive = TRUE), 540)
+  expect_length(list.files(dir, recursive = TRUE), 528)
   # The installed hash list holds the hashes recorded when the masters were
   # imported; tools/logos-archive.R copies them from SHA256.json.
   recorded <- utils::read.table(system.file("cttir", "logos.sha256", package = "hexmakR"),
@@ -79,8 +79,8 @@ test_that("the archive holds exactly the SVG and PDF masters of the source tree"
   out <- withr::local_tempdir()
   utils::untar(test_path("..", "..", "inst", "cttir", "logos.tar.xz"), exdir = out, tar = "internal")
   files <- sort(list.files(folder, pattern = "[.](svg|pdf)$", recursive = TRUE), method = "radix")
-  expect_length(files, 540)
-  expect_equal(sum(endsWith(files, ".pdf")), 270)
+  expect_length(files, 528)
+  expect_equal(sum(endsWith(files, ".pdf")), 264)
   expect_identical(sort(list.files(out, recursive = TRUE, all.files = TRUE), method = "radix"), files)
   for (f in files) expect_identical(read_bytes(file.path(out, f)), read_bytes(file.path(folder, f)), info = f)
   recorded <- jsonlite::fromJSON(test_path("..", "..", "inst", "cttir", "SHA256.json"))

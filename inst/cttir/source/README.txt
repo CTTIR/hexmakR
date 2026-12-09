@@ -1,8 +1,8 @@
 CTTIR R HEX SYSTEM V5 / CODER EDITION
 25 October 2026
 
-45 identities. Names inside the hex. Transparent exteriors. Entirely R-drawn.
-Includes 37 R packages, five companion apps, hyperloom, phenoloom and CTTIR.
+44 identities. Names inside the hex. Transparent exteriors. Entirely R-drawn.
+Includes 36 R packages, five companion apps, hyperloom, phenoloom and CTTIR.
 
 WHAT CHANGED
 The named composition puts the exact package name inside the lower part of
@@ -87,7 +87,7 @@ included. install_package_assets.R supports an optional local asset copy.
 No GitHub repository or published site is changed by this kit.
 
 REVIEW
-Open index.html locally to browse all 45 identities and switch compositions
+Open index.html locally to browse all 44 identities and switch compositions
 and colour modes. The webpage supplies its own neutral canvas; the individual
 assets retain transparent exteriors. CTTIR_R_Hex_Gallery.pdf shows both forms.
 gallery/ contains transparent review PNGs, and gallery/two-versions.png
@@ -107,7 +107,7 @@ alt can avoid repeating the package name to a screen reader.
 SOURCE MAP
 design_tokens.csv       shared fonts, documentation neutrals and topic seeds
 R/cttir_hex.R           composition, exact-name fitting, transparent exports
-R/motifs.R              45 custom scientific illustrations
+R/motifs.R              44 custom scientific illustrations
 R/primitives.R          reusable R vector geometry
 R/palette.R             group-tinted surfaces and material roles
 R/accessibility.R       documented colour-vision simulation matrices

@@ -25,7 +25,7 @@ This is a new submission of hexmakR 0.5.0.
 
 ## Notes for the CRAN team
 
-* The source tarball is about 2.2 MB. The 270 SVG and 270 PDF logo masters
+* The source tarball is about 2.2 MB. The 264 SVG and 264 PDF logo masters
   are shipped as one compressed archive (`inst/cttir/logos.tar.xz`) and
   unpacked into the session temporary directory when first used; PNG versions
   are rendered on demand and never written outside `tempdir()` unless the

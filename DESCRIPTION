@@ -18,7 +18,7 @@ Description: Create publication-ready hexagon stickers for R packages
     upload support, font selection, and export to transparent PNG. Designed
     for the R package ecosystem with presets for CRAN, Bioconductor,
     Tidyverse, and domain-specific colour palettes. Includes the CTTIR v5
-    library of 45 native R vector identities, editable shapes, reproducible
+    library of 44 native R vector identities, editable shapes, reproducible
     JSON projects, and transparent PNG, SVG and PDF export with package
     names inside the hexagon. Project logos also support pentagonal and
     square frames.

@@ -30,7 +30,7 @@
 
 #' Browse the CTTIR v5 identities
 #'
-#' The registry includes 37 R packages, five companion apps, two suites and
+#' The registry includes 36 R packages, five companion apps, two suites and
 #' the CTTIR organisation identity. Exact spelling and case are preserved.
 #' @param family Optional family key used to filter the registry.
 #' @return A data frame with identity, repository, family, symbol, kind and source.
@@ -56,7 +56,7 @@ hex_catalog <- function(family = NULL) {
 
 #' Locate an original approved v5 asset
 #'
-#' The 270 SVG and 270 PDF files are the unchanged supplied masters. They are
+#' The 264 SVG and 264 PDF files are the unchanged supplied masters. They are
 #' installed in one compressed archive, which is unpacked once per session, and
 #' an SVG or PDF request returns a copy with the master's exact bytes. PNG
 #' versions are rendered from the SVG master on demand with the 'rsvg' package,

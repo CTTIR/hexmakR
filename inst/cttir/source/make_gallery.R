@@ -37,7 +37,7 @@ cttir_gallery_page <- function(g,page,mode="light",layout="lockup") {
     cttir_draw(g$rows$name[i],g$rows$family[i],mode,layout,newpage=FALSE)
     grid::popViewport()
   }
-  grid::grid.text(base::sprintf("V5 / 45 identities / %s / %s",mode,layout),.035,.024,just="left",
+  grid::grid.text(base::sprintf("V5 / 44 identities / %s / %s",mode,layout),.035,.024,just="left",
     gp=grid::gpar(fontfamily=font,fontsize=9,col="#555555"))
   grid::grid.text(base::sprintf("%02d / 07",page),.965,.024,just="right",
     gp=grid::gpar(fontfamily=font,fontface=2,fontsize=9,col="#555555"))

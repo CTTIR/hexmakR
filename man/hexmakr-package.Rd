@@ -17,7 +17,7 @@ across 7 categories, custom image upload support, system font families
 and the bundled JetBrains Mono, and transparent PNG export.
 
 The default Designer starts a fresh logo. Add, duplicate, remove and edit
-individual parts; optionally reuse components from 45 archived vector
+individual parts; optionally reuse components from 44 archived vector
 identities. JSON projects, R recipes and PNG/SVG/PDF exports retain edits
 across hexagonal, pentagonal or square logos.
 Import portable PNG/JPEG figures or supported SVG components, select and
@@ -33,7 +33,7 @@ drag items, rotate individual parts, and organise named groups.
 \item \code{\link[=hex_edit_layer]{hex_edit_layer()}} --edit individual part properties and points.
 \item \code{\link[=hex_design]{hex_design()}} --fresh or explicitly selected archive design.
 \item \code{\link[=hex_export]{hex_export()}} --vector and raster export.
-\item \code{\link[=hex_catalog]{hex_catalog()}} --all 45 registered identities.
+\item \code{\link[=hex_catalog]{hex_catalog()}} --all 44 registered identities.
 \item \code{\link[=hex_sticker]{hex_sticker()}} --programmatic hex sticker creation; returns a ggplot
 object.
 \item \code{\link[=hexmakr_app]{hexmakr_app()}} --launch the interactive Shiny designer.
