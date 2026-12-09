@@ -3,7 +3,8 @@ Title: Editable Hex Stickers and Project Logos
 Version: 0.5.0
 Authors@R: c(
     person("R.", "Heller", , "raban.heller@uni-ulm.de",
-           role = c("aut", "cre", "cph")),
+           role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin")),
     person("The JetBrains Mono Project Authors", role = "cph",
            comment = "JetBrains Mono font")
   )
