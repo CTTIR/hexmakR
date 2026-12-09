@@ -4,11 +4,11 @@ type: software
 title: 'hexmakR: Editable Hex Stickers and Project Logos'
 version: 0.5.0
 authors:
+- family-names: Hube
+  given-names: Philipp
 - family-names: Heller
   given-names: R.
   affiliation: "Ulm University"
-- family-names: Hube
-  given-names: Philipp
 repository-code: https://github.com/CTTIR/hexmakR
 url: https://cttir.github.io/hexmakR/
 license: MIT
