@@ -55,7 +55,7 @@ without a frame or name. Add primitives there to work from an empty canvas.
 
 ## Browse the archive
 
-The v5 library contains 45 identities. Their 270 original SVG and 270 PDF
+The v5 library contains 44 identities. Their 264 original SVG and 264 PDF
 masters are included unchanged in a compressed archive; `hex_asset()` returns
 copies of them and renders the PNG versions from the SVG masters, and the five
 icon sizes with the package renderer, on demand. Light, dark and
@@ -192,7 +192,7 @@ workspace remains available as `hexmakr_app(workspace = "classic")`.
 ## Original catalogue and legacy references
 
 ```{r regenerate, eval=FALSE}
-# 45 x (2 layouts x 3 modes x 3 formats + 5 icons) = 1,035 exports
+# 44 x (2 layouts x 3 modes x 3 formats + 5 icons) = 1,012 exports
 hex_render_catalog("exports")
 ```
 

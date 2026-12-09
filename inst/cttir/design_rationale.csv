@@ -5,7 +5,6 @@ scimagR,clinical,Imaging tile with stacked vertebral elements and continuous cor
 zhncommandR,clinical,"Clinical audit dashboard with cohort, survival and verification cues"
 brainwritR,evidence,Idea exchange around a central writing tool
 delphyr,evidence,Five input panels converging on a consensus centre
-delphyrApp,evidence,Consensus mechanism within an application frame
 researchR,evidence,Research surveillance radar with a source record
 scimapR,evidence,Citation topology connecting publication nodes
 inferguidR,methods,Faceted compass for navigable statistical inference

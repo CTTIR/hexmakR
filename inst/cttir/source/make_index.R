@@ -18,10 +18,10 @@ cttir_make_index <- function(root=".") {
     'article img{display:block;width:100%;height:auto;aspect-ratio:6/6.928;object-fit:contain;background:transparent}a{color:var(--cttir-link);text-underline-offset:3px}.download{display:inline-block;font-size:13px;margin-top:12px}',
     ':focus-visible{outline:3px solid var(--cttir-link);outline-offset:4px}footer{margin-top:32px;font-size:13px}code{font-family:var(--cttir-font-code)}',
     '</style></head><body><main><header><div class="eyebrow">CTTIR / CODE + CRAFT / V5</div>',
-    '<h1>One identity. Two compositions.</h1><p>45 scientific identities drawn directly in R. Choose artwork only or a name inside the hex. Every asset has a transparent exterior; this review page supplies the neutral background.</p>',
+    '<h1>One identity. Two compositions.</h1><p>44 scientific identities drawn directly in R. Choose artwork only or a name inside the hex. Every asset has a transparent exterior; this review page supplies the neutral background.</p>',
     '<nav aria-label="Preview controls"><label>Composition<select id="layout"><option value="lockup">Name inside hex</option><option value="hex">Artwork only</option></select></label>',
     '<label>Theme<select id="theme"><option value="light">Light</option><option value="dark">Dark</option><option value="auto">System</option></select></label>',
-    '<label>Colour<select id="colour"><option value="colour">Topic colour</option><option value="mono">Grayscale (light)</option></select></label></nav></header><section class="grid" aria-label="All 45 identities">')
+    '<label>Colour<select id="colour"><option value="colour">Topic colour</option><option value="mono">Grayscale (light)</option></select></label></nav></header><section class="grid" aria-label="All 44 identities">')
   footer<-c('</section><footer>Inter for prose. JetBrains Mono for package names and code. See <a href="integration/ADOPTION.txt">adoption instructions</a>. <a href="CTTIR_R_Hex_Gallery.pdf">Both compositions as PDF</a>.</footer></main>',
     '<script>',
     'const layout=document.getElementById("layout"),theme=document.getElementById("theme"),colour=document.getElementById("colour"),media=matchMedia("(prefers-color-scheme: dark)");',

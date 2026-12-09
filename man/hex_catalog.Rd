@@ -13,7 +13,7 @@ hex_catalog(family = NULL)
 A data frame with identity, repository, family, symbol, kind and source.
 }
 \description{
-The registry includes 37 R packages, five companion apps, two suites and
+The registry includes 36 R packages, five companion apps, two suites and
 the CTTIR organisation identity. Exact spelling and case are preserved.
 }
 \examples{

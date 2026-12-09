@@ -34,7 +34,7 @@ An absolute file path in \code{dir}: the copy of the SVG or PDF master,
 or the rendered PNG or icon.
 }
 \description{
-The 270 SVG and 270 PDF files are the unchanged supplied masters. They are
+The 264 SVG and 264 PDF files are the unchanged supplied masters. They are
 installed in one compressed archive, which is unpacked once per session, and
 an SVG or PDF request returns a copy with the master's exact bytes. PNG
 versions are rendered from the SVG master on demand with the 'rsvg' package,

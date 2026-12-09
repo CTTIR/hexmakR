@@ -77,7 +77,15 @@ test_that("canvas dragging accounts for nested archive viewports and rotation", 
   expect_equal(unname(after - before), c(.1, .08, .1, .08), tolerance = .005)
   expect_identical(moved$layers$part_0001$angle, 40)
   expect_identical(moved$layers$part_0001$scale, 1.2)
-  source <- hex_design("delphyrApp")
+  # No identity of the library nests a viewport inside its motif, so the
+  # delphyr motif is drawn inside one here.
+  motif <- cttir_motif
+  local_mocked_bindings(cttir_motif = function(name, s, small = FALSE) {
+    grid::pushViewport(grid::viewport(.5, .49, .81, .81))
+    on.exit(grid::popViewport())
+    motif(name, s, small)
+  })
+  source <- hex_design("delphyr")
   tree <- hex_grob(source)
   ids <- names(tree$children)
   paths <- vapply(tree$children, function(g) paste(as.character(.layer_leaf(g)$vp), collapse = ""), character(1))

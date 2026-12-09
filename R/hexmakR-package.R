@@ -12,7 +12,7 @@
 #' and the bundled JetBrains Mono, and transparent PNG export.
 #'
 #' The default Designer starts a fresh logo. Add, duplicate, remove and edit
-#' individual parts; optionally reuse components from 45 archived vector
+#' individual parts; optionally reuse components from 44 archived vector
 #' identities. JSON projects, R recipes and PNG/SVG/PDF exports retain edits
 #' across hexagonal, pentagonal or square logos.
 #' Import portable PNG/JPEG figures or supported SVG components, select and
@@ -29,7 +29,7 @@
 #' * [hex_edit_layer()] --edit individual part properties and points.
 #' * [hex_design()] --fresh or explicitly selected archive design.
 #' * [hex_export()] --vector and raster export.
-#' * [hex_catalog()] --all 45 registered identities.
+#' * [hex_catalog()] --all 44 registered identities.
 #'
 #' * [hex_sticker()] --programmatic hex sticker creation; returns a ggplot
 #'   object.
