@@ -6,6 +6,8 @@ version: 0.5.0
 authors:
 - family-names: Heller
   given-names: R.
+- family-names: Hube
+  given-names: Philipp
 repository-code: https://github.com/CTTIR/hexmakR
 url: https://cttir.github.io/hexmakR/
 license: MIT
