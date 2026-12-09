@@ -9,7 +9,7 @@ icons** across 7 categories, custom image upload support, system font
 families and the bundled JetBrains Mono, and transparent PNG export.
 
 The default Designer starts a fresh logo. Add, duplicate, remove and
-edit individual parts; optionally reuse components from 45 archived
+edit individual parts; optionally reuse components from 44 archived
 vector identities. JSON projects, R recipes and PNG/SVG/PDF exports
 retain edits across hexagonal, pentagonal or square logos. Import
 portable PNG/JPEG figures or supported SVG components, select and drag
@@ -45,7 +45,7 @@ items, rotate individual parts, and organise named groups.
   –vector and raster export.
 
 - [`hex_catalog()`](https://cttir.github.io/hexmakR/reference/hex_catalog.md)
-  –all 45 registered identities.
+  –all 44 registered identities.
 
 - [`hex_sticker()`](https://cttir.github.io/hexmakR/reference/hex_sticker.md)
   –programmatic hex sticker creation; returns a ggplot object.
@@ -77,11 +77,15 @@ Useful links:
 
 ## Author
 
-**Maintainer**: R. Heller <raban.heller@uni-ulm.de> \[copyright holder\]
+**Maintainer**: R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm
+University; Technische Universität Berlin; Charité – Universitätsmedizin
+Berlin) \[copyright holder\]
 
 Authors:
 
-- R. Heller <raban.heller@uni-ulm.de> \[copyright holder\]
+- R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm University;
+  Technische Universität Berlin; Charité – Universitätsmedizin Berlin)
+  \[copyright holder\]
 
 Other contributors:
 

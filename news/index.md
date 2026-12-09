@@ -12,6 +12,12 @@ never released, and prepares the package for its first CRAN submission.
 
 ### Changes since 0.4.0
 
+- The CTTIR v5 library no longer contains `delphyrApp`. The delphyr
+  application became part of the delphyr package and uses the `delphyr`
+  artwork, so the library has 44 identities and ships 264 SVG and 264
+  PDF masters. `hex_asset("delphyrApp")` and `hex_design("delphyrApp")`
+  now report an unknown identity; use `"delphyr"`. The other masters are
+  unchanged.
 - Exports, saved projects, R recipes and cached gallery assets are
   completed beside their destination before replacement. A drawing or
   final rename failure preserves the previous file. Graphics exports

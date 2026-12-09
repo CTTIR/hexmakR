@@ -29,7 +29,7 @@ from an empty canvas.
 
 ## Browse the archive
 
-The v5 library contains 45 identities. Their 270 original SVG and 270
+The v5 library contains 44 identities. Their 264 original SVG and 264
 PDF masters are included unchanged in a compressed archive;
 [`hex_asset()`](https://cttir.github.io/hexmakR/reference/hex_asset.md)
 returns copies of them and renders the PNG versions from the SVG
@@ -262,7 +262,7 @@ The classic workspace remains available as
 
 ``` r
 
-# 45 x (2 layouts x 3 modes x 3 formats + 5 icons) = 1,035 exports
+# 44 x (2 layouts x 3 modes x 3 formats + 5 icons) = 1,012 exports
 hex_render_catalog("exports")
 ```
 

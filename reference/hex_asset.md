@@ -1,6 +1,6 @@
 # Locate an original approved v5 asset
 
-The 270 SVG and 270 PDF files are the unchanged supplied masters. They
+The 264 SVG and 264 PDF files are the unchanged supplied masters. They
 are installed in one compressed archive, which is unpacked once per
 session, and an SVG or PDF request returns a copy with the master's
 exact bytes. PNG versions are rendered from the SVG master on demand
@@ -70,7 +70,7 @@ the rendered PNG or icon.
 
 ``` r
 hex_asset("phenoscapR")
-#> [1] "/tmp/Rtmp1NoyFW/hexmakR-assets/phenoscapR/lockup-dark.svg"
+#> [1] "/tmp/RtmpRO6Dcd/hexmakR-assets/phenoscapR/lockup-dark.svg"
 # For a persistent cache, set dir = tools::R_user_dir("hexmakR", "cache").
 if (requireNamespace("rsvg", quietly = TRUE)) {
   png <- hex_asset("phenoscapR", format = "png", dir = tempfile())
@@ -81,5 +81,5 @@ if (capabilities("cairo")) {
   hex_asset("phenoscapR", layout = "icon", format = "png", size = 64,
             dir = tempfile())
 }
-#> [1] "/tmp/Rtmp1NoyFW/file1dd43be3c3ee/phenoscapR/icon-64.png"
+#> [1] "/tmp/RtmpRO6Dcd/file1a8e1bf141dc/phenoscapR/icon-64.png"
 ```

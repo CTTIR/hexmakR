@@ -16,7 +16,7 @@ Mono font: unsupported characters and names that cannot fit at six
 points produce an explanatory error. Later manual layer edits can move
 or enlarge the name beyond the frame.
 
-The secondary **CTTIR Gallery** contains 45 identities with their
+The secondary **CTTIR Gallery** contains 44 identities with their
 original SVG and PDF masters;
 [`hex_asset()`](https://cttir.github.io/hexmakR/reference/hex_asset.md)
 renders PNG and icon versions on demand. Browse for inspiration, import
