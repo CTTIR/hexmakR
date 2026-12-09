@@ -54,11 +54,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin) [copyright holder]
+\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
 
 Authors:
 \itemize{
-  \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin) [copyright holder]
+  \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
 }
 
 Other contributors:
