@@ -39,6 +39,6 @@ restored <- hex_read_design(path)
 hex_layers(restored)
 #>           id     type    fill     col points  role   name visible
 #> 1 layer_0001  polygon #191919 #000000      6 frame  Frame    TRUE
-#> 2 layer_0002 pathgrob #FFFFFF    <NA>   1050  name   Name    TRUE
+#> 2 layer_0002 pathgrob #FFFFFF    <NA>   1048  name   Name    TRUE
 #> 3  part_0001   circle #009E73 #FFFFFF      1 added Circle    TRUE
 ```

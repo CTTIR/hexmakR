@@ -43,7 +43,7 @@ design <- hex_add_part(design, "line",
 hex_layers(design)
 #>           id     type    fill     col points  role   name visible
 #> 1 layer_0001  polygon #191919 #000000      6 frame  Frame    TRUE
-#> 2 layer_0002 pathgrob #FFFFFF    <NA>   1265  name   Name    TRUE
+#> 2 layer_0002 pathgrob #FFFFFF    <NA>   1263  name   Name    TRUE
 #> 3  part_0001   circle #009E73 #FFFFFF      1 added Circle    TRUE
 #> 4  part_0002    lines #009E73   white      2 added   Line    TRUE
 print(design)

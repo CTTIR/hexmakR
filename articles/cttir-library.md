@@ -16,7 +16,7 @@ project <- hex_add_part(project, "polygon",
 hex_layers(project)
 #>           id     type    fill     col points  role   name visible
 #> 1 layer_0001  polygon #191919 #000000      5 frame  Frame    TRUE
-#> 2 layer_0002 pathgrob #FFFFFF    <NA>   1050  name   Name    TRUE
+#> 2 layer_0002 pathgrob #FFFFFF    <NA>   1048  name   Name    TRUE
 #> 3  part_0001   circle #009E73 #FFFFFF      1 added Circle    TRUE
 #> 4  part_0002  polygon #009E73 #FFFFFF      3 added  Shape    TRUE
 ```
@@ -160,7 +160,7 @@ project <- hex_duplicate_part(project, "part_0001")
 hex_layers(project)
 #>           id     type    fill     col points  role     name visible
 #> 1 layer_0001  polygon #191919 #000000      5 frame    Frame    TRUE
-#> 2 layer_0002 pathgrob #FFFFFF    <NA>   1050  name     Name    TRUE
+#> 2 layer_0002 pathgrob #FFFFFF    <NA>   1048  name     Name    TRUE
 #> 3  part_0001   circle #45B59A #FFFFFF      1 added Circle 1    TRUE
 #> 4  part_0002  polygon #009E73 #FFFFFF      3 added    Shape    TRUE
 #> 5  part_0003    lines #0C4E4B #0C4E4B      7 added     Line    TRUE
