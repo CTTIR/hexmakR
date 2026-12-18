@@ -66,8 +66,8 @@ library(hexmakR)
 design <- logo_design("My package")
 ```
 
-This creates a hexagonal frame and name with no archived scientific motif.
-The name sits inside the lower part of the frame. A pentagon or square is
+This creates a hexagonal frame and name with no archived scientific motif. The
+name is placed within the lower part of the frame. A pentagon or square is
 available with `shape = "pentagon"` or `shape = "square"`.
 
 Add your own artwork as individually editable parts:
@@ -97,7 +97,7 @@ All 46 generic icons remain available:
 logo_design("Study", shape = "square", icon = "microscope")
 ```
 
-Archive reuse is optional. Add selected artwork to the design you are making:
+Archive reuse is optional. Add the selected artwork to the current design:
 
 ```{r archive-reuse}
 head(hex_catalog())
