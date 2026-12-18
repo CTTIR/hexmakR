@@ -121,8 +121,8 @@
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/CTTIR/hexmakR" class="external-link">hexmakR</a></span><span class="op">)</span></span>
 <span><span class="va">design</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/logo_design.html">logo_design</a></span><span class="op">(</span><span class="st">"My package"</span><span class="op">)</span></span></code></pre></div>
 <p>This creates a hexagonal frame and name with no archived scientific
-motif. The name sits inside the lower part of the frame. A pentagon or
-square is available with <code>shape = "pentagon"</code> or
+motif. The name is placed within the lower part of the frame. A pentagon
+or square is available with <code>shape = "pentagon"</code> or
 <code>shape = "square"</code>.</p>
 <p>Add your own artwork as individually editable parts:</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
@@ -152,8 +152,8 @@ frame and name have <code>layer_</code> IDs. Obtain the current IDs from
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/logo_design.html">logo_design</a></span><span class="op">(</span><span class="st">"Study"</span>, shape <span class="op">=</span> <span class="st">"square"</span>, icon <span class="op">=</span> <span class="st">"microscope"</span><span class="op">)</span></span></code></pre></div>
 <p><img src="getting-started_files/figure-html/icon-logo-1.png" class="r-plt" alt="Dark square logo named Study with a pale microscope icon above the name." width="288"></p>
-<p>Archive reuse is optional. Add selected artwork to the design you are
-making:</p>
+<p>Archive reuse is optional. Add the selected artwork to the current
+design:</p>
 <div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu"><a href="../reference/hex_catalog.html">hex_catalog</a></span><span class="op">(</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="co">#&gt;          name        repo   family      symbol      kind</span></span>

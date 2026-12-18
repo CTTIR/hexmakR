@@ -23,10 +23,10 @@ library(hexmakR)
 hexmakr_app()
 ```
 
-The default **Designer** opens a new logo with a frame and the name “New
-project”. It contains no archived motif. The **CTTIR Gallery** tab is an
-optional source of inspiration and reusable parts. The application title
-is the text **hexmakR**.
+By default, the **Designer** opens a new logo comprising a frame and the
+name “New project”. No archived motif is included. The **CTTIR Gallery**
+tab is an optional source of inspiration and reusable parts. The
+application title is the text **hexmakR**.
 
 ## Create your own logo
 
@@ -111,8 +111,9 @@ reopening a project does not need the original upload.
 
 ## Reuse archive artwork
 
-Open **CTTIR Gallery** and select an identity. The preview and part list
-update; your current logo and undo history stay unchanged.
+Open **CTTIR Gallery** and select an identity. The preview and the list
+of parts are updated. The current logo and undo history remain
+unchanged.
 
 - **Add selected part to my logo** imports just the chosen native
   component.
@@ -176,5 +177,5 @@ system families and the bundled JetBrains Mono used for v5 names.
 PNG/JPEG uploads retain their proportions. An invalid edit or upload
 displays an error and keeps the last valid preview, download and
 filename until corrected. Use this workspace for existing
-generic-sticker workflows; the default Designer provides individually
+generic-sticker workflows. The default Designer provides individually
 editable vector parts and portable projects.

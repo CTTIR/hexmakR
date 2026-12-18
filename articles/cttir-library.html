@@ -107,7 +107,7 @@
 <div class="section level2">
 <h2 id="create-first-reuse-when-useful">Create first, reuse when useful<a class="anchor" aria-label="anchor" href="#create-first-reuse-when-useful"></a>
 </h2>
-<p>A new project starts with its own name and frame, without an archived
+<p>Each project starts with a new name and frame without an archived
 motif:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">project</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/logo_design.html">logo_design</a></span><span class="op">(</span><span class="st">"My project"</span>, shape <span class="op">=</span> <span class="st">"pentagon"</span><span class="op">)</span></span>
@@ -231,8 +231,8 @@ the source frame and name:</p>
 <code class="sourceCode R"><span><span class="va">project</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/hex_reuse_part.html">hex_reuse_part</a></span><span class="op">(</span><span class="va">project</span>, <span class="st">"phenoscapR"</span><span class="op">)</span></span></code></pre></div>
 <p>The destination keeps its name, frame, palette and existing parts.
 Each import stores a validated snapshot of native source settings and
-edits, and remains independently editable. Imported colours therefore
-stay as chosen in the source until you edit those parts. Changing an
+edits, and remains independently editable. The original colours are
+therefore retained until the corresponding parts are edited. Changing an
 archive selection does not alter imported artwork.</p>
 </div>
 <div class="section level2">
@@ -282,10 +282,10 @@ API:</p>
 shapes become independently editable vector paths. Neither needs its
 original file after import. SVG curves use bounded vector polylines.
 Solid fills/strokes, transforms and local references are supported.
-Outline text and flatten gradients, masks, filters, group opacity or
-intersecting clips first; unsupported features produce an error. Uploads
-are capped at 10 MiB and rasters at 8192 pixels per side and 16 million
-pixels total. See <code><a href="../reference/hex_import_art.html">?hex_import_art</a></code> for the complete
+First outline the text and flatten gradients, masks, filters, group
+opacity or intersecting clips. Unsupported features result in an error.
+Uploads are capped at 10 MiB and rasters at 8192 pixels per side and 16
+million pixels total. See <code><a href="../reference/hex_import_art.html">?hex_import_art</a></code> for the complete
 supported subset and bounds.</p>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/hex_save_design.html">hex_save_design</a></span><span class="op">(</span><span class="va">project</span>, <span class="st">"project.json"</span><span class="op">)</span></span>
@@ -331,9 +331,9 @@ workspace remains available as
 <div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># 44 x (2 layouts x 3 modes x 3 formats + 5 icons) = 1,012 exports</span></span>
 <span><span class="fu"><a href="../reference/hex_render_catalog.html">hex_render_catalog</a></span><span class="op">(</span><span class="st">"exports"</span><span class="op">)</span></span></code></pre></div>
-<p>This regenerates designs from native R geometry. Use
-<code><a href="../reference/hex_asset.html">hex_asset()</a></code> when the unchanged approved master is
-required.</p>
+<p>This regenerates designs from native R geometry. If the approved
+master is required in its original form, use
+<code><a href="../reference/hex_asset.html">hex_asset()</a></code>.</p>
 <p>The twelve names present only in the older hexstickers repository
 remain legacy SVG references under <code>inst/cttir/legacy</code> in the
 source repository. They are not claimed as approved v5 motifs.

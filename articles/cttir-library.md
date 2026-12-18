@@ -4,8 +4,7 @@
 
 ## Create first, reuse when useful
 
-A new project starts with its own name and frame, without an archived
-motif:
+Each project starts with a new name and frame without an archived motif:
 
 ``` r
 
@@ -146,8 +145,8 @@ project <- hex_reuse_part(project, "phenoscapR")
 
 The destination keeps its name, frame, palette and existing parts. Each
 import stores a validated snapshot of native source settings and edits,
-and remains independently editable. Imported colours therefore stay as
-chosen in the source until you edit those parts. Changing an archive
+and remains independently editable. The original colours are therefore
+retained until the corresponding parts are edited. Changing an archive
 selection does not alter imported artwork.
 
 ## Edit, duplicate and remove
@@ -208,10 +207,10 @@ PNG/JPEG becomes one image part with embedded bytes; supported SVG
 shapes become independently editable vector paths. Neither needs its
 original file after import. SVG curves use bounded vector polylines.
 Solid fills/strokes, transforms and local references are supported.
-Outline text and flatten gradients, masks, filters, group opacity or
-intersecting clips first; unsupported features produce an error. Uploads
-are capped at 10 MiB and rasters at 8192 pixels per side and 16 million
-pixels total. See
+First outline the text and flatten gradients, masks, filters, group
+opacity or intersecting clips. Unsupported features result in an error.
+Uploads are capped at 10 MiB and rasters at 8192 pixels per side and 16
+million pixels total. See
 [`?hex_import_art`](https://cttir.github.io/hexmakR/reference/hex_import_art.md)
 for the complete supported subset and bounds.
 
@@ -266,9 +265,9 @@ The classic workspace remains available as
 hex_render_catalog("exports")
 ```
 
-This regenerates designs from native R geometry. Use
-[`hex_asset()`](https://cttir.github.io/hexmakR/reference/hex_asset.md)
-when the unchanged approved master is required.
+This regenerates designs from native R geometry. If the approved master
+is required in its original form, use
+[`hex_asset()`](https://cttir.github.io/hexmakR/reference/hex_asset.md).
 
 The twelve names present only in the older hexstickers repository remain
 legacy SVG references under `inst/cttir/legacy` in the source

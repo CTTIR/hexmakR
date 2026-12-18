@@ -30,8 +30,8 @@ design <- logo_design("My package")
 ```
 
 This creates a hexagonal frame and name with no archived scientific
-motif. The name sits inside the lower part of the frame. A pentagon or
-square is available with `shape = "pentagon"` or `shape = "square"`.
+motif. The name is placed within the lower part of the frame. A pentagon
+or square is available with `shape = "pentagon"` or `shape = "square"`.
 
 Add your own artwork as individually editable parts:
 
@@ -77,8 +77,8 @@ logo_design("Study", shape = "square", icon = "microscope")
 ![Dark square logo named Study with a pale microscope icon above the
 name.](getting-started_files/figure-html/icon-logo-1.png)
 
-Archive reuse is optional. Add selected artwork to the design you are
-making:
+Archive reuse is optional. Add the selected artwork to the current
+design:
 
 ``` r
 

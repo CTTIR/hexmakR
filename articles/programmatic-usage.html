@@ -109,7 +109,8 @@
 <div class="section level2">
 <h2 id="editable-logo-projects">Editable logo projects<a class="anchor" aria-label="anchor" href="#editable-logo-projects"></a>
 </h2>
-<p>The current project API starts from a fresh name and frame:</p>
+<p>In the current project API, a new project is initialised with a name
+and a frame:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/CTTIR/hexmakR" class="external-link">hexmakR</a></span><span class="op">)</span></span>
 <span><span class="va">design</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/logo_design.html">logo_design</a></span><span class="op">(</span><span class="st">"My project"</span>, shape <span class="op">=</span> <span class="st">"square"</span><span class="op">)</span></span>
@@ -205,8 +206,8 @@ chain additional ggplot2 layers:</p>
 <h2 id="integration-with-usethis-pkgdown">Integration with usethis / pkgdown<a class="anchor" aria-label="anchor" href="#integration-with-usethis-pkgdown"></a>
 </h2>
 <p>The conventional location for a package logo is
-<code>man/figures/logo.png</code>. Once placed there, both usethis and
-pkgdown will automatically pick it up.</p>
+<code>man/figures/logo.png</code>. Both usethis and pkgdown
+automatically recognise the file at this location.</p>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Inside your package directory:</span></span>
 <span><span class="fu"><a href="../reference/hex_sticker.html">hex_sticker</a></span><span class="op">(</span></span>

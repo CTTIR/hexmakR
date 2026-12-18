@@ -13,7 +13,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Editable logo projects
 
-The current project API starts from a fresh name and frame:
+In the current project API, a new project is initialised with a name and
+a frame:
 
 ``` r
 
@@ -134,8 +135,8 @@ for (pkg in packages) {
 ## Integration with usethis / pkgdown
 
 The conventional location for a package logo is `man/figures/logo.png`.
-Once placed there, both usethis and pkgdown will automatically pick it
-up.
+Both usethis and pkgdown automatically recognise the file at this
+location.
 
 ``` r
 
