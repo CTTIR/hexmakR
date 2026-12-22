@@ -2,6 +2,9 @@
 
 ![hexmakR logo](figures/logo.svg)![hexmakR logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889938` is reserved for `hexmakR` and
+will resolve after publication.
+
 ## Create first, reuse when useful
 
 Each project starts with a new name and frame without an archived motif:

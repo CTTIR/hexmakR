@@ -2,6 +2,9 @@
 
 ![hexmakR logo](figures/logo.svg)![hexmakR logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889938` is reserved for `hexmakR` and
+will resolve after publication.
+
 [![R-CMD-check](https://github.com/CTTIR/hexmakR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/hexmakR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/hexmakR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/hexmakR/)
 [![Codecov test
